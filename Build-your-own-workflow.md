@@ -90,3 +90,17 @@ def get_test_data(path='.'):
 The convention is that these sets are found in `/data` and called `train.csv` and `test.csv`, but we kept this element flexible to accommodate a large number of possible input data connectors.
 
 The script is used by [`testing.py`](rampwf/utils/testing.py) which reads the files, implements the cross-validation split, instantiates the workflow with the submission, and trains and tests it. It is rather instructive to read this script to understand how we train the workflows. It is quite straightforward so we do not detail it here.
+
+<!-- RAMP studio -->
+[rstudio]: http://www.ramp.studio "RAMP main website"
+[email]: mailto:admin@ramp.studio "Mailto: admin@ramp.studio"
+[signup]: http://www.ramp.studio/sign-up "RAMP sign-up page"
+[problems]: http://www.ramp.studio/problems "List of past RAMP challenges"
+[themes]: http://www.ramp.studio/data_science_themes "Data science themes"
+[domains]: http://www.ramp.studio/data_domains "Data domains"
+
+<!-- git repos -->
+[rworkflow]: https://github.com/paris-saclay-cds/ramp-workflow "Define RAMP score, workflow and CV scheme"
+[rboard]: https://github.com/paris-saclay-cds/ramp-board "RAMP frontend library"
+[rdata]: https://github.com/ramp-data "Organization for RAMP open data sets"
+[rkits]: https://github.com/ramp-kits "Organization for RAMP starting kits"

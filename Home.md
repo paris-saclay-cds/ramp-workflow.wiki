@@ -8,3 +8,4 @@
 #### `ramp-kits`
 
 - Anatomy of a ramp-kit
+- Submit to a data challenge

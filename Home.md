@@ -1,5 +1,12 @@
 # Welcome to the ramp-workflow wiki!
 
+#### Who are you ?
+
+- I am a data science teacher
+- I am a data science student / novice data scientist
+- I am a practicing data scientist
+- I am a machine learning researcher
+
 #### `ramp-workflow`
 
 - [[Build your own workflow|Build-your-own-workflow]]

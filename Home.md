@@ -17,4 +17,4 @@
 #### `ramp-kits`
 
 - Anatomy of a ramp-kit
-- Submit to a data challenge
+- [[Submit to a data challenge on ramp.studio|Submit-to-a-data-challenge]]

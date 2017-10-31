@@ -1,0 +1,28 @@
+Starting kits in [ramp-kits](https://github.com/ramp-kits) are working workflows and workflow instantiations.  
+They work **out of the box**. 
+
+Start by cloning the kit `<ramp_kit_name>` in the repository of your choosing
+
+```bash
+$ cd /path/to/your/ramp-kits/directory
+$ git clone https://github.com/ramp-kits/<ramp_kit_name>.git
+```
+
+install all the required dependencies
+
+```bash
+$ cd <ramp_kit_name>
+$ pip install -r requirements.txt
+```
+
+download the local testing data (if needed)
+
+```bash
+$ python download_data.py
+```
+
+and test the default submission by running the `ramp_test_submission` script
+
+```bash
+$ ramp_test_submission
+```

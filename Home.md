@@ -16,6 +16,6 @@
 
 #### `ramp-kits`
 
-- [[Getting started with a ramp-kit|Getting-started-with-a-ramp-kit]]
+- [[Getting started|Getting-started-with-a-ramp-kit]]
 - [[Anatomy of a ramp-kit|Anatomy-of-a-ramp-kit]]
 - [[Submit to a data challenge on ramp.studio|Submit-to-a-data-challenge]]

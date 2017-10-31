@@ -11,7 +11,7 @@
 #### `ramp-workflow`
 
 - [[Build your own workflow|Build-your-own-workflow]]
-- Prepare a RAMP event
+- [[Prepare a RAMP event|Prepare-a-RAMP-event]]
 - [[Contribute to ramp-workflow|Contribute-to-ramp-workflow]]
 
 #### `ramp-kits`

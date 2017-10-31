@@ -49,7 +49,7 @@
 [boston_ramp]: https://ramp.studio/problems/boston_housing
 [titanic_ramp]: https://ramp.studio/problems/titanic
 [mnist_ramp]: https://ramp.studio/problems/MNIST
-[mnistsimpl_ramp]: https://ramp.studio/problems/MNIST
+[mnistsimpl_ramp]: https://ramp.studio/problems/MNIST_simplified
 [seaice_ramp]: https://ramp.studio/problems/sea_ice
 [drug_ramp]: https://ramp.studio/problems/drug_spectra
 [air_ramp]: https://ramp.studio/problems/air_passengers

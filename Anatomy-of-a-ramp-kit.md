@@ -50,6 +50,6 @@ The base directory of any ramp-kit should look like
   │       ├── <file1>.py
   │       └── <file2>.py
   ```
-    Each submission written by a participant shall consist of a new directory within `submissions`. The name of this new directory will serve as the ID for the submission. This directory **must**   contain the same filenames as the `starting\_kit`.
+    Each submission written by a participant shall consist of a new directory within `submissions`. The name of this new directory will serve as the ID for the submission. This directory **must**   contain the same filenames as the `starting_kit`.
 
 [rworkflow]: https://github.com/paris-saclay-cds/ramp-workflow "Define RAMP score, workflow and CV scheme"

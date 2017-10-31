@@ -2,9 +2,9 @@
 
 #### Who are you ?
 
-- [[I am a data science teacher|I-am-a-data-science-teacher]]
 - [[I am a data science student / novice data scientist|I-am-a-data-science-student]]
 - [[I am a practicing data scientist|I-am-a-practicing-data-scientist]]
+- [[I am a data science teacher|I-am-a-data-science-teacher]]
 - [[I am a machine learning researcher|I-am-a-machine-learning-researcher]]
 - [[I am a researcher in a domain science|I-am-a-researcher-in-a-domain-science]]
 

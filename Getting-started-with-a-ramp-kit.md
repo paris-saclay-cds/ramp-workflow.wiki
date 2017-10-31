@@ -1,5 +1,5 @@
 Starting kits in [ramp-kits](https://github.com/ramp-kits) are working workflows and workflow instantiations.  
-They work **out of the box** once you have [installed `ramp-workflow`](https://github.com/paris-saclay-cds/ramp-workflow#how-to-use-this-bundle). 
+They work **out of the box** once you have [installed `ramp-workflow`](https://github.com/paris-saclay-cds/ramp-workflow/wiki/Installing-ramp-workflow).
 
 Start by cloning the kit `<ramp_kit_name>` in the repository of your choosing
 

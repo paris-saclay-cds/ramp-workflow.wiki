@@ -21,8 +21,8 @@ download the local testing data (if needed)
 $ python download_data.py
 ```
 
-and test the default submission by running the `ramp_test_submission` script
+and test the default submission by running a quick test with the `ramp_test_submission` script
 
 ```bash
-$ ramp_test_submission
+$ ramp_test_submission --quick-test
 ```

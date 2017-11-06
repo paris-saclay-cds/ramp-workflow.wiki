@@ -11,3 +11,5 @@
   - Push this commit to github: `git push --tag`
 
 That's all. Now a new release will be available on github and `rampwf.__version__` will indicated the new version number.
+
+(TODO: we should update this with how to upload to PyPI once we do this)

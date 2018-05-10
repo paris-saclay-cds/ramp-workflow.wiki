@@ -12,7 +12,7 @@ problem_title = 'Titanic survival classification'
 
 #### 2. Choose a prediction type.
 
-The prediction types are in [`rampwf/prediction_types`](rampwf/prediction_types)
+The prediction types are in [`rampwf/prediction_types`](https://github.com/paris-saclay-cds/ramp-workflow/blob/master/rampwf/prediction_types)
 
 ```python
 _prediction_label_names = [0, 1]
@@ -20,21 +20,21 @@ prediction_type = rw.prediction_types.make_multiclass(
     label_names=_prediction_label_names)
 ```
 
-Typical prediction types are [`multiclass`](rampwf/prediction_types/multiclass.py) and [`regression`](rampwf/prediction_types/regression.py). For multiclass (or [multi-target regression](https://github.com/ramp-kits/epidemium2_cancer_mortality/blob/master/problem.py)) you need to pass the label names that we usually put into a local variable `_prediction_label_names`. It can be a list of strings or integers.
+Typical prediction types are [`multiclass`](rampwf/prediction_types/multiclass.py) and [`regression`](https://github.com/paris-saclay-cds/ramp-workflow/blob/master/rampwf/prediction_types/regression.py). For multiclass (or [multi-target regression](https://github.com/ramp-kits/epidemium2_cancer_mortality/blob/master/problem.py)) you need to pass the label names that we usually put into a local variable `_prediction_label_names`. It can be a list of strings or integers.
 
 #### 3. Choose a workflow.
 
-Available workflows are in [`rampwf/workflows`](rampwf/workflows).
+Available workflows are in [`rampwf/workflows`](https://github.com/paris-saclay-cds/ramp-workflow/blob/master/rampwf/workflows).
 
 ```python
 workflow = rw.workflows.FeatureExtractorClassifier()
 ```
 
-Typical workflows are a single [`classifier`](rampwf/workflows/classifier.py) or a [feature extractor followed by a classifier](rampwf/workflows/feature_extractor_classifier.py) used here, but we have more complex workflows, named after the first problem that used them (e.g., [`drug_spectra`](rampwf/workflows/drug_spectra.py), two feature extractors, a classifier, and a regressor; or [`air_passengers`](rampwf/workflows/air_passengers.py), a feature extractor followed by a regressor, but also an `external_data.csv` that the feature extractor can merge with the training set). Each workflow implements a class which has `train_submission` and `test_submission` member functions that train and test submissions, and a `workflow_element_names` field containing the file names that `test_submission` expects in `submissions/starting_kit` or `submissions/<new-submission_name>`.
+Typical workflows are a single [`classifier`](https://github.com/paris-saclay-cds/ramp-workflow/blob/master/rampwf/workflows/classifier.py) or a [feature extractor followed by a classifier](https://github.com/paris-saclay-cds/ramp-workflow/blob/master/rampwf/workflows/feature_extractor_classifier.py) used here, but we have more complex workflows, named after the first problem that used them (e.g., [`drug_spectra`](https://github.com/paris-saclay-cds/ramp-workflow/blob/master/rampwf/workflows/drug_spectra.py), two feature extractors, a classifier, and a regressor; or [`air_passengers`](https://github.com/paris-saclay-cds/ramp-workflow/blob/master/rampwf/workflows/air_passengers.py), a feature extractor followed by a regressor, but also an `external_data.csv` that the feature extractor can merge with the training set). Each workflow implements a class which has `train_submission` and `test_submission` member functions that train and test submissions, and a `workflow_element_names` field containing the file names that `test_submission` expects in `submissions/starting_kit` or `submissions/<new-submission_name>`.
 
 #### 4. Choose score types.
 
-Score types are metrics from [`rampwf/score_types`](rampwf/score_types)
+Score types are metrics from [`rampwf/score_types`](https://github.com/paris-saclay-cds/ramp-workflow/blob/master/rampwf/score_types)
 
 ```python
 score_types = [
@@ -43,7 +43,7 @@ score_types = [
     rw.score_types.NegativeLogLikelihood(name='nll')]
 ```
 
-Typical score types are [`accuracy`](rampwf/score_types/accuracy.py) or [`RMSE`](rampwf/score_types/rmse.py). Each score type implements a class with member functions `score_function` and `__call__` (the former usually using the latter) and fields
+Typical score types are [`accuracy`](https://github.com/paris-saclay-cds/ramp-workflow/blob/master/rampwf/score_types/accuracy.py) or [`RMSE`](https://github.com/paris-saclay-cds/ramp-workflow/blob/master/rampwf/score_types/rmse.py). Each score type implements a class with member functions `score_function` and `__call__` (the former usually using the latter) and fields
 
   1. `name`, that `ramp_test_submission` uses in the logs; also the column name in the RAMP leaderboard,
   2. `precision`: the number of decimal digits,
@@ -89,7 +89,7 @@ def get_test_data(path='.'):
 
 The convention is that these sets are found in `/data` and called `train.csv` and `test.csv`, but we kept this element flexible to accommodate a large number of possible input data connectors.
 
-The script is used by [`testing.py`](rampwf/utils/testing.py) which reads the files, implements the cross-validation split, instantiates the workflow with the submission, and trains and tests it. It is rather instructive to read this script to understand how we train the workflows. It is quite straightforward so we do not detail it here.
+The script is used by [`testing.py`](https://github.com/paris-saclay-cds/ramp-workflow/blob/master/rampwf/utils/testing.py) which reads the files, implements the cross-validation split, instantiates the workflow with the submission, and trains and tests it. It is rather instructive to read this script to understand how we train the workflows. It is quite straightforward so we do not detail it here.
 
 <!-- RAMP studio -->
 [rstudio]: http://www.ramp.studio "RAMP main website"

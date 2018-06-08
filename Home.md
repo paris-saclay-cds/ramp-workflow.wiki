@@ -12,6 +12,7 @@
 
 - [[Installation|Installing-ramp-workflow]]
 - [[Build your own workflow|Build-your-own-workflow]]
+- [[The anatomy of a predictive experiment: what happens when `ramp_test_submission` is called|Anatomy-of-a-predictive-experiment]]
 - [[Prepare a RAMP event|Prepare-a-RAMP-event]]
 - [[Contribute to ramp-workflow|Contribute-to-ramp-workflow]]
 

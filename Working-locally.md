@@ -75,10 +75,10 @@ of metrics and the split (train, validation, or test):
 
 It is also possible to specify on which metric (and split) to sort:
 
-`ramp_leaderboard --metric=nll --sort_by=valid_nll,train_nll --asc`
+`ramp_leaderboard --metric=nll --sort_by=valid_nll,test_nll --asc`
 
-will sort first by `valid_nll` then `test_nll` ascending
-(by default, if asc is not given, it is descending)
+will sort first by `valid_nll` then `test_nll` (in case of ties) 
+ascending (by default, if asc is not given, it is descending)
 
 For more information:
 

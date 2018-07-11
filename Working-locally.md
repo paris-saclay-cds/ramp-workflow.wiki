@@ -36,10 +36,9 @@ Typing `ramp_leaderboard` in the RAMP kit folder can display something like this
 +----+---------------------+--------------+--------------+--------------+
 ```
 
-Each row of the table correspond to a submission, each column to a metric computed
+Each row of the table correspond to a submission, each column corresponds to a metric computed
 on a split of the data (train, valid or test). `acc` here stands for accuracy.
-By default the first metric name (here `acc`) according to the alphabetical order
-is display.
+The list of available metrics depend on the RAMP kit and are specified in `problem.py`.
 
 By default only a default metric is displayed, but it is customizable:
 

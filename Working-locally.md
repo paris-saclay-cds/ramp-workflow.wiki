@@ -4,7 +4,7 @@ In order to test locally your submission, you should use `ramp_test_submission`.
 
 `ramp_test_submission --submission starting_kit`
 
-then
+and
 
 `ramp_test_submission --submission random_forest_10_10`
 

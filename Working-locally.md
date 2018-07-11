@@ -15,12 +15,13 @@ It is often necessary to compare the performance of different submissions. To do
 
 e.g.,
 
-`ramp_test_submission --submission starting_kit --save-y-preds` and
+`ramp_test_submission --submission starting_kit --save-y-preds` 
+
+and
 
 `ramp_test_submission --submission random_forest_10_10 --save-y-preds`
 
 Now that the predictions and scores are saved, you can use `ramp_leaderboard` to compare them.
-
 Typing `ramp_leaderboard` in the RAMP kit folder can display something like this:
 
 ```

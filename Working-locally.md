@@ -37,7 +37,7 @@ Typing `ramp_leaderboard` in the RAMP kit folder can display something like this
 ```
 
 Each row of the table correspond to a submission, each column corresponds to a metric computed
-on a split of the data (train, valid or test). `acc` here stands for accuracy.
+on a split of the data (train, validation, or test). `acc` here stands for accuracy.
 The list of available metrics depend on the RAMP kit and are specified in `problem.py`.
 
 By default only a default metric is displayed, but it is customizable:
@@ -58,7 +58,7 @@ To get the list of available metrics, you can use the following:
 `ramp_leaderboard --help-metrics`
 
 It is also possible to specify exactly the columns of the table by indicating the list
-of metrics and on the split (train, valid, or test):
+of metrics and on the split (train, validation, or test):
 
 ```
 > ramp_leaderboard --cols=train_acc,train_nll,valid_nll

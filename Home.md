@@ -20,4 +20,5 @@
 
 - [[Getting started|Getting-started-with-a-ramp-kit]]
 - [[Anatomy of a ramp-kit|Anatomy-of-a-ramp-kit]]
+- [[Working locally|Working-locally]]
 - [[Submit to a data challenge on ramp.studio|Submit-to-a-data-challenge]]

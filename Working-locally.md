@@ -2,7 +2,13 @@ As discussed in [[Anatomy of a ramp-kit|Anatomy-of-a-ramp-kit]], the directory s
 
 In order to test locally your submission, you should use `ramp_test_submission`. Suppose you have two folders `submissions/starting_kit` and `submissions/random_forest_10_10` in your RAMP kit. In order to test these submissions locally you can use:
 
-`ramp_test_submission --submission starting_kit` and `ramp_test_submission --submission random_forest_10_10`. The model will be trained and the different metrics will be display for training, validation and test data.
+`ramp_test_submission --submission starting_kit`
+
+then
+
+`ramp_test_submission --submission random_forest_10_10`
+
+The model will be trained and the different metrics will be display for training, validation and test data.
 
 It is often necessary to compare the performance of different submissions. To do that, you need to save the predictions and the metrics using the option --save-y-preds:
 
@@ -48,7 +54,12 @@ By default only a default metric is displayed, but it is customizable:
 +----+---------------------+--------------+--------------+--------------+
 ```
 
-You could also display specific columns:
+To get the list of available metrics, you can use the following:
+
+`ramp_leaderboard --help-metrics`
+
+It is also possible to specify exactly the columns of the table by indicating the list
+of metrics and on the split (train, valid, or test):
 
 ```
 > ramp_leaderboard --cols=train_acc,train_nll,valid_nll
@@ -63,16 +74,7 @@ You could also display specific columns:
 
 ```
 
-To get the list of available metrics, you can use the following:
-
-`ramp_leaderboard --help-metrics`
-
-It is also possible to specify exactly the columns of the table by indicating the list
-of metrics and on the split (train, valid, or test):
-
-`ramp_leaderboard --cols=train_nll,valid_acc,test_acc`
-
-It is also possible to specify on which metric to sort:
+It is also possible to specify on which metric (and split) to sort:
 
 `ramp_leaderboard --metric=nll --sort-by=valid_nll,train_nll --asc`
 

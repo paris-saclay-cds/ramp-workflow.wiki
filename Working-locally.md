@@ -9,7 +9,6 @@ and
 `ramp_test_submission --submission random_forest_10_10`
 
 The model will be trained and the different metrics will be display for training, validation and test data.
-
 It is often necessary to compare the performance of different submissions. To do that, you need to save the predictions and the metrics using the option --save-y-preds:
 
 `ramp_test_submission --submission <name> --save-y-preds`

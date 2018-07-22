@@ -7,6 +7,7 @@ Getting started with a given kit `<ramp_kit_name>` is a quick 4-step process.
 ```bash
 $ cd /path/to/your/ramp-kits/directory
 $ git clone https://github.com/ramp-kits/<ramp_kit_name>.git
+$ cd <ramp_kit_name>
 ```
 
 ### Install dependencies
@@ -14,14 +15,15 @@ $ git clone https://github.com/ramp-kits/<ramp_kit_name>.git
 - with [conda](https://conda.io/miniconda.html) and the `environment.yml` file (preferred method)
 
    ```bash
-   $ cd <ramp_kit_name>
    $ conda env create -f environment.yml  # create the virtual env
-   $ source activate <ramp-kit-name>      # activate the virtual env
+   ```
+   and activate the virtual environment, **named after the kit**
+   ```bash
+   $ source activate <ramp_kit_name>
    ```
 - with `pip` and the `requirements.txt` file
 
    ```bash
-   $ cd <ramp_kit_name>
    $ pip install -r requirements.txt
    ```
 

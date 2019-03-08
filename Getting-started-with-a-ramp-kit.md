@@ -38,3 +38,12 @@ $ python download_data.py
 ```bash
 $ ramp_test_submission --quick-test
 ```
+Alternatively, for example if you want to use a debugger, you can run the script from a python environment by
+```
+from rampwf.utils.testing import assert_submission
+```
+then
+```
+assert_submission()
+```
+See the signature of [assert submission](https://github.com/paris-saclay-cds/ramp-workflow/blob/master/rampwf/utils/testing.py#L63) for optional parameters.
